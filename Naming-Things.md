@@ -1,6 +1,3 @@
-### Location
-Yes, they need to live in the proper module. A trait may be used by things in other modules which only indicates a dependency between the two modules and should indicate that the module exists to provide functionality to others.
-
 ### Naming
 
 Item | Type | Example
